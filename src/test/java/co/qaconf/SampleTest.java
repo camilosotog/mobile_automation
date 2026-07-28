@@ -20,6 +20,7 @@ import java.time.Duration;
 public class SampleTest {
 
     private AppiumDriver driver;
+    // hola
 
     @BeforeEach
     public void configuracionAppium() throws MalformedURLException {
